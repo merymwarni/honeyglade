@@ -8531,3 +8531,103 @@ main {
         padding: 13px;
     }
 }
+
+/* =========================================
+   GAME CENTER - GAME 03 TO GAME 06
+========================================= */
+
+#activities .mission-card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    overflow: hidden;
+    border-radius: 18px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#activities .mission-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+#activities .mission-image {
+    position: relative;
+    width: 100%;
+    height: 220px;
+    overflow: hidden;
+}
+
+#activities .mission-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+#activities .mission-card:hover .mission-image img {
+    transform: scale(1.05);
+}
+
+#activities .mission-badge {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    z-index: 2;
+}
+
+#activities .mission-body {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 22px;
+}
+
+#activities .mission-category {
+    display: inline-block;
+    margin-bottom: 12px;
+}
+
+#activities .mission-body h2 {
+    margin-bottom: 12px;
+    line-height: 1.4;
+}
+
+#activities .mission-body p {
+    line-height: 1.7;
+    margin-bottom: 18px;
+}
+
+#activities .mission-level {
+    margin-top: auto;
+    margin-bottom: 18px;
+}
+
+#activities .mission-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: fit-content;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+#activities .mission-button:hover {
+    transform: translateY(-2px);
+}
+
+/* Responsive Game Center */
+@media (max-width: 600px) {
+    #activities .mission-image {
+        height: 190px;
+    }
+
+    #activities .mission-body {
+        padding: 18px;
+    }
+
+    #activities .mission-body h2 {
+        font-size: 1.15rem;
+    }
+}
