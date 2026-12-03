@@ -5912,11 +5912,15 @@ main {
 
 #guide .guide-journey {
     position: relative;
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
     max-width: 850px;
     margin: 0 auto 45px;
+}
+
+#guide .guide-step:last-child {
+    grid-column: 1 / -1;
 }
 
 #guide .guide-step {
@@ -6069,6 +6073,15 @@ main {
     #guide .guide-ending h2 {
         font-size: 21px;
     }
+
+    #guide .guide-journey {
+    grid-template-columns: 1fr;
+    gap: 15px;
+}
+
+#guide .guide-step:last-child {
+    grid-column: auto;
+}
 }
 
 
@@ -8062,6 +8075,17 @@ main {
     top: 0;
     left: 0;
     border: none;
+}
+
+.lesson-video-wrapper video {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    object-fit: contain;
+    border: none;
+    display: block;
 }
 
 .video-learning-note {
